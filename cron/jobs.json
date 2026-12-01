@@ -22,32 +22,32 @@
       "schedule_display": "0 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 135
+        "completed": 140
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-22T12:48:28.094606+08:00",
-      "next_run_at": "2026-11-26T12:00:00+08:00",
-      "last_run_at": "2026-11-25T12:00:27.887713+08:00",
-      "last_status": "error",
-      "last_error": "RuntimeError: HTTP 400: Request path cannot be relayed",
+      "next_run_at": "2026-12-01T12:00:00+08:00",
+      "last_run_at": "2026-11-30T12:02:58.635614+08:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "deliver": "qqbot",
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
       "fire_claim": null,
-      "failure_streak": 1,
+      "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-11-25T12:00:00+08:00",
-        "dispatched_at": "2026-11-25T12:00:08.975137+08:00",
+        "scheduled_at": "2026-11-30T12:00:00+08:00",
+        "dispatched_at": "2026-11-30T12:00:08.969806+08:00",
         "lateness_seconds": 9.0,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "36a50c6a8d3b4ccab853ecc6fbe1c202"
+        "56efd7111dc84289a644b6392a326409"
       ],
       "last_failure": {
         "at": "2026-11-25T12:00:27.887713+08:00",
@@ -76,15 +76,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 121
+        "completed": 125
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-31T09:14:01.360019+08:00",
-      "next_run_at": "2026-11-27T09:00:00+08:00",
-      "last_run_at": "2026-11-26T09:00:37.140196+08:00",
+      "next_run_at": "2026-12-01T09:00:00+08:00",
+      "last_run_at": "2026-11-30T09:00:35.869433+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -101,13 +101,13 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-11-26T09:00:00+08:00",
-        "dispatched_at": "2026-11-26T09:00:08.969842+08:00",
+        "scheduled_at": "2026-11-30T09:00:00+08:00",
+        "dispatched_at": "2026-11-30T09:00:08.973867+08:00",
         "lateness_seconds": 9.0,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "72b5b6fc19734271a010efad2399c51d"
+        "e14fe1a720d9456ebd7f0139cc324f13"
       ],
       "last_failure": {
         "at": "2026-11-25T10:13:48.672079+08:00",
@@ -136,32 +136,32 @@
       "schedule_display": "50 23 * * *",
       "repeat": {
         "times": null,
-        "completed": 117
+        "completed": 121
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-31T10:11:17.754483+08:00",
-      "next_run_at": "2026-11-26T23:50:00+08:00",
-      "last_run_at": "2026-11-25T23:50:35.461957+08:00",
-      "last_status": "error",
-      "last_error": "RuntimeError: HTTP 400: Request path cannot be relayed",
+      "next_run_at": "2026-11-30T23:50:00+08:00",
+      "last_run_at": "2026-11-29T23:50:26.291616+08:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "deliver": "qqbot",
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
       "fire_claim": null,
-      "failure_streak": 2,
+      "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-11-25T23:50:00+08:00",
-        "dispatched_at": "2026-11-25T23:50:08.969301+08:00",
+        "scheduled_at": "2026-11-29T23:50:00+08:00",
+        "dispatched_at": "2026-11-29T23:50:08.975722+08:00",
         "lateness_seconds": 9.0,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "42af60ed0e8343e8b0442990e93a7ffb"
+        "b946be8e5c0349d48f340ae606a5a379"
       ],
       "last_failure": {
         "at": "2026-11-25T23:50:35.461957+08:00",
@@ -195,17 +195,17 @@
       "schedule_display": "30 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 125
+        "completed": 131
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-10T20:58:24.553786+08:00",
-      "next_run_at": "2026-11-26T12:30:00+08:00",
-      "last_run_at": "2026-11-25T12:30:37.075715+08:00",
-      "last_status": "error",
-      "last_error": "RuntimeError: HTTP 400: Request path cannot be relayed",
+      "next_run_at": "2026-12-01T12:30:00+08:00",
+      "last_run_at": "2026-11-30T12:31:45.648658+08:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "deliver": "qqbot",
       "origin": {
@@ -218,20 +218,20 @@
       "enabled_toolsets": null,
       "workdir": null,
       "fire_claim": null,
-      "failure_streak": 1,
+      "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-11-25T12:30:00+08:00",
-        "dispatched_at": "2026-11-25T12:30:08.972569+08:00",
-        "lateness_seconds": 9.0,
+        "scheduled_at": "2026-11-30T12:30:00+08:00",
+        "dispatched_at": "2026-11-30T12:30:26.980852+08:00",
+        "lateness_seconds": 27.0,
         "kind": "on_time"
       },
       "interpreter": "/home/ecs-assist-user/.hermes/scripts/python3",
       "canonical_completions": [
-        "b52e8dd28ad746a68112776838deaaaf"
+        "526f8fab0e9c461aaa6db7b0375845d5"
       ],
       "last_failure": {
-        "at": "2026-11-25T12:30:37.075715+08:00",
-        "detail": "RuntimeError: HTTP 400: Request path cannot be relayed"
+        "at": "2026-11-29T12:31:13.283084+08:00",
+        "detail": "Restart-safe cron worker exited with status 1 after adopting this execution, without writing a durable terminal state; whether side effects ran is unknown."
       }
     },
     {
@@ -261,17 +261,17 @@
       "schedule_display": "0 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 114
+        "completed": 119
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-15T22:20:02.822658+08:00",
-      "next_run_at": "2026-11-26T14:00:00+08:00",
-      "last_run_at": "2026-11-25T14:00:24.881615+08:00",
-      "last_status": "error",
-      "last_error": "RuntimeError: HTTP 400: Request path cannot be relayed",
+      "next_run_at": "2026-12-01T14:00:00+08:00",
+      "last_run_at": "2026-11-30T14:01:18.824162+08:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "deliver": "qqbot",
       "origin": {
@@ -284,10 +284,10 @@
       "enabled_toolsets": null,
       "workdir": null,
       "fire_claim": null,
-      "failure_streak": 1,
+      "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-11-25T14:00:00+08:00",
-        "dispatched_at": "2026-11-25T14:00:08.974349+08:00",
+        "scheduled_at": "2026-11-30T14:00:00+08:00",
+        "dispatched_at": "2026-11-30T14:00:08.991984+08:00",
         "lateness_seconds": 9.0,
         "kind": "on_time"
       },
@@ -296,7 +296,7 @@
         "detail": "RuntimeError: HTTP 400: Request path cannot be relayed"
       },
       "canonical_completions": [
-        "02e8d32cd0ea43a2bbf64740550d4566"
+        "51fc5aae81f34fe5bd4e794b6f186167"
       ]
     },
     {
@@ -322,39 +322,39 @@
       "schedule_display": "5 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 30
+        "completed": 35
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-29T12:23:03.044638+08:00",
-      "next_run_at": "2026-11-26T14:05:00+08:00",
-      "last_run_at": "2026-11-25T14:05:14.989059+08:00",
-      "last_status": "error",
-      "last_error": "RuntimeError: HTTP 400: Request path cannot be relayed",
+      "next_run_at": "2026-12-01T14:05:00+08:00",
+      "last_run_at": "2026-11-30T14:07:08.887177+08:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
         "at": "2026-11-25T14:05:14.989059+08:00",
         "detail": "RuntimeError: HTTP 400: Request path cannot be relayed"
       },
-      "failure_streak": 1,
+      "failure_streak": 0,
       "deliver": "qqbot",
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-25T14:05:00+08:00",
-        "dispatched_at": "2026-11-25T14:05:08.970790+08:00",
+        "scheduled_at": "2026-11-30T14:05:00+08:00",
+        "dispatched_at": "2026-11-30T14:05:08.971509+08:00",
         "lateness_seconds": 9.0,
         "kind": "on_time"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "931f015da3154cdab5b2fedbf52a3c01"
+        "0f3300f9c8dd433eafa37375d86ac9fa"
       ]
     }
   ],
-  "updated_at": "2026-11-26T09:00:37.915169+08:00"
+  "updated_at": "2026-11-30T14:07:10.101566+08:00"
 }
