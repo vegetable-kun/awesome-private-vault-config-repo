@@ -6,8 +6,8 @@
       "prompt": "给用户一个简短的工作日早晨提醒：\n1.今天的日程以及从最近的情况和任何任务工具中推测出的1-3件最高优先事项。鼓励性质，简短，信息集中。\n2.搜索https://github.com/NousResearch/hermes-agent/releases项目是否发布新版本(一天之内），不管是否更新都精简输出一句话表示。",
       "skills": [],
       "skill": null,
-      "model": "baidu/ernie-5.5-flash-preview:free",
-      "provider": "openrouter",
+      "model": "stepfun/step-3.7-flash:free",
+      "provider": "nous",
       "provider_snapshot": null,
       "model_snapshot": null,
       "base_url": null,
@@ -22,15 +22,15 @@
       "schedule_display": "0 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 140
+        "completed": 144
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-22T12:48:28.094606+08:00",
-      "next_run_at": "2026-12-01T12:00:00+08:00",
-      "last_run_at": "2026-11-30T12:02:58.635614+08:00",
+      "next_run_at": "2026-12-05T12:00:00+08:00",
+      "last_run_at": "2026-12-04T12:27:37.823779+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -41,17 +41,17 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T12:00:00+08:00",
-        "dispatched_at": "2026-11-30T12:00:08.969806+08:00",
-        "lateness_seconds": 9.0,
+        "scheduled_at": "2026-12-04T12:00:00+08:00",
+        "dispatched_at": "2026-12-04T12:00:59.274626+08:00",
+        "lateness_seconds": 59.3,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "56efd7111dc84289a644b6392a326409"
+        "4a6b4e3c188b4e2a89b78f470517005d"
       ],
       "last_failure": {
-        "at": "2026-11-25T12:00:27.887713+08:00",
-        "detail": "RuntimeError: HTTP 400: Request path cannot be relayed"
+        "at": "2026-12-03T12:09:07.881541+08:00",
+        "detail": "RuntimeError: HTTP 429: You've reached this model's current fair-share rate limit. It adapts to demand — retry after the indicated delay, or try an alternate model."
       }
     },
     {
@@ -60,8 +60,8 @@
       "prompt": "发送广州市番禺区天气预报给 QQ 用户 57544CD377342E3D0BDDA7ABE789C15E。\n\n运行 `python3 ~/.hermes/scripts/panyu_weather.py` 获取天气数据和中国气象信息，分析后整理成简洁的天气预报。\n\n输出格式：markdown格式的简洁的天气信息 + 精简的中国气象信息 + 温馨提示，适当用emoji表达。\n开头模板：🌤️ 早上好！今天是<日期>，广州番禺天气预报来啦~\n结尾使用简洁且幽默风趣的两句话温馨提示天气总览，作为收尾。",
       "skills": [],
       "skill": null,
-      "model": "baidu/ernie-5.5-flash-preview:free",
-      "provider": "openrouter",
+      "model": "stepfun/step-3.7-flash:free",
+      "provider": "nous",
       "provider_snapshot": null,
       "model_snapshot": null,
       "base_url": null,
@@ -76,15 +76,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 125
+        "completed": 129
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-31T09:14:01.360019+08:00",
-      "next_run_at": "2026-12-01T09:00:00+08:00",
-      "last_run_at": "2026-11-30T09:00:35.869433+08:00",
+      "next_run_at": "2026-12-05T09:00:00+08:00",
+      "last_run_at": "2026-12-04T09:11:25.575146+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -101,13 +101,13 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T09:00:00+08:00",
-        "dispatched_at": "2026-11-30T09:00:08.973867+08:00",
-        "lateness_seconds": 9.0,
+        "scheduled_at": "2026-12-04T09:00:00+08:00",
+        "dispatched_at": "2026-12-04T09:00:59.276278+08:00",
+        "lateness_seconds": 59.3,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "e14fe1a720d9456ebd7f0139cc324f13"
+        "67d74e1bafb444d0a70f8f4d192721c3"
       ],
       "last_failure": {
         "at": "2026-11-25T10:13:48.672079+08:00",
@@ -120,8 +120,8 @@
       "prompt": "给用户一条简短的晚间收尾提醒：提醒检查是否有未完成的小事，建议花 2 分钟收尾. 简单回顾今天的完成情况（可选）. 祝好梦，明天见\\n\\n语气温和、简洁，不超过 100 字，中文。不提日历、不提明天行程、不提任何外部数据源。",
       "skills": [],
       "skill": null,
-      "model": "baidu/ernie-5.5-flash-preview:free",
-      "provider": "openrouter",
+      "model": "stepfun/step-3.7-flash:free",
+      "provider": "nous",
       "provider_snapshot": null,
       "model_snapshot": null,
       "base_url": null,
@@ -136,15 +136,15 @@
       "schedule_display": "50 23 * * *",
       "repeat": {
         "times": null,
-        "completed": 121
+        "completed": 125
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-31T10:11:17.754483+08:00",
-      "next_run_at": "2026-11-30T23:50:00+08:00",
-      "last_run_at": "2026-11-29T23:50:26.291616+08:00",
+      "next_run_at": "2026-12-04T23:50:00+08:00",
+      "last_run_at": "2026-12-03T23:51:52.485756+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -155,17 +155,17 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-11-29T23:50:00+08:00",
-        "dispatched_at": "2026-11-29T23:50:08.975722+08:00",
-        "lateness_seconds": 9.0,
+        "scheduled_at": "2026-12-03T23:50:00+08:00",
+        "dispatched_at": "2026-12-03T23:50:59.272242+08:00",
+        "lateness_seconds": 59.3,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "b946be8e5c0349d48f340ae606a5a379"
+        "1da8422eb6e44abeb99cfb01e53f1494"
       ],
       "last_failure": {
-        "at": "2026-11-25T23:50:35.461957+08:00",
-        "detail": "RuntimeError: HTTP 400: Request path cannot be relayed"
+        "at": "2026-11-30T23:50:58.196263+08:00",
+        "detail": "RuntimeError: HTTP 429: Provider returned error"
       }
     },
     {
@@ -176,8 +176,8 @@
         "ai-daily-briefing"
       ],
       "skill": "ai-daily-briefing",
-      "model": "baidu/ernie-5.5-flash-preview:free",
-      "provider": "openrouter",
+      "model": "stepfun/step-3.7-flash:free",
+      "provider": "nous",
       "provider_snapshot": null,
       "model_snapshot": null,
       "base_url": null,
@@ -195,15 +195,15 @@
       "schedule_display": "30 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 131
+        "completed": 135
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-10T20:58:24.553786+08:00",
-      "next_run_at": "2026-12-01T12:30:00+08:00",
-      "last_run_at": "2026-11-30T12:31:45.648658+08:00",
+      "next_run_at": "2026-12-05T12:30:00+08:00",
+      "last_run_at": "2026-12-04T12:43:53.717366+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -220,14 +220,14 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T12:30:00+08:00",
-        "dispatched_at": "2026-11-30T12:30:26.980852+08:00",
-        "lateness_seconds": 27.0,
+        "scheduled_at": "2026-12-04T12:30:00+08:00",
+        "dispatched_at": "2026-12-04T12:30:59.272309+08:00",
+        "lateness_seconds": 59.3,
         "kind": "on_time"
       },
       "interpreter": "/home/ecs-assist-user/.hermes/scripts/python3",
       "canonical_completions": [
-        "526f8fab0e9c461aaa6db7b0375845d5"
+        "58dee6a0ddab45faac93a5a174626b4e"
       ],
       "last_failure": {
         "at": "2026-11-29T12:31:13.283084+08:00",
@@ -240,8 +240,8 @@
       "prompt": "这是热点新闻速览任务。抓取脚本已由 Hermes 直接执行，其 stdout 已自动注入。\n\n【素材说明】\n抓取脚本（news_fetcher.sh）已由 Hermes 用 bash 直接运行，其 stdout 是 JSON，含 title/source/url/date，约 30 条候选，已自动注入本次运行的上下文。\n若素材为空或少于 5 条，只回复「【采集异常】本次未取到足够素材」并停止。禁止编造、禁止凑数。\n\n【脚本失败处理 · 最高优先级，不可绕过】\n若本次运行的上下文中出现 `## Script Error` 段落（说明抓取脚本执行失败、没有任何真实素材），\n必须只输出下面这一行，然后立即结束：\n\n【采集异常】抓取脚本执行失败\n\n此情形下禁止：\n· 用网页搜索、模型知识储备或任何方式自行补充新闻\n· 凭记忆编写标题、来源、日期或链接\n· 输出平台诊断、降级说明、\"以下为模型整理\"之类的交代\n· 输出除上面那一行以外的任何字符\n\n没有脚本素材 = 没有新闻。哪怕你\"知道\"今天发生了什么，也不许写。\n\n合并所有来源，精选 20 条最有价值的新闻（实际不足 20 条时按真实条数输出，标题行写实际条数，**不要为凑数硬塞低价值条目，也不用解释为什么不足**），按以下格式投递到 QQ。输出格式示例：\n\n📰 热点速览（日期）| 共 20 条\n\n1️⃣【技术/AI】\n{标题}\n| 来源：{平台名} | {日期} |\n| 分析：xxx |\n| {链接} |\n\n2️⃣【热点/综合】\n{标题}\n| 来源：{平台名} | {日期} |\n| 分析：xxx |\n| {链接} |\n\n...（按类型分组，技术 AI 优先排列）\n\n要求：\n\n每条新闻格式：【来源】标题 + 换行 + 日期 + 换行 + 链接\n过滤娱乐八卦、低俗、低价值内容\n优先科技、财经、社会时事热点、国际新闻等事实性新闻、有信息深度的内容\n平台覆盖：优先让多个平台入选（IT之家、少数派、百度热搜、知乎热榜、B站）。\n**这是内部判断，不要在报告里统计或说明各平台入选了几条。**某平台没有合格条目就直接跳过，**严禁输出平台缺口诊断表、数据核对过程或凑数讨论**。\n语气：简洁、不啰嗦。使用简体中文。\n\n【输出纪律 · 最高优先级】\n你的最终响应只包含报告正文本身。\n· 若上下文含 `## Script Error`，忽略本节所有格式要求，只输出「【采集异常】抓取脚本执行失败」。\n· 第一行必须是 `📰` 开头的标题行。\n· 最后一行必须是最后一条新闻的链接，链接之后立即结束，**不得追加任何内容**。\n· 报告写完即停。不要写总结段、平台覆盖统计、条数复核、注释或补充说明。\n· 严禁重复输出已在上文出现过的链接。\n\n严禁出现：筛选过程、保留/淘汰理由、打分表、平台缺口诊断、条数统计、自问自答、置信度说明、结语、总结、以及任何形式的思考草稿。所有取舍判断在内部完成，不要写出来。\n投递说明：\n\n本任务由 Hermes cron 调度运行，最终响应将自动通过 Hermes QQ Bot 平台（官方 QQ Bot）投递给管理员。\n管理员 QQ ID：57544CD377342E3D0BDDA7ABE789C15E\n请直接输出格式文本，无需调用任何消息发送接口（ NapCat 或其他）。\n\n【记忆规则（continuity 已开启）】\n- 上一次运行的输出已作为上下文注入，**只提取其中已报道的新闻标题**用于去重。\n- **忽略上一轮的筛选过程、诊断、计数和格式**；不要模仿、不要复述、不要延续上一轮的写法。\n- 对今日已报道且无新进展的热点，仅用一句话标注\"【追踪】xxx，暂无新变化\"即可，不再重复完整条目。\n- 对持续发酵的热点标注\"【追踪】\"并简述最新进展（2-3句）。\n- 无需完整复述旧闻，将思考精力放在新增内容的分析和分类上。\n- 搜索降级关键词：热点新闻 科技 AI 财经 国际 社会时事",
       "skills": [],
       "skill": null,
-      "model": "baidu/ernie-5.5-flash-preview:free",
-      "provider": "openrouter",
+      "model": "stepfun/step-3.7-flash:free",
+      "provider": "nous",
       "provider_snapshot": null,
       "model_snapshot": null,
       "base_url": null,
@@ -261,15 +261,15 @@
       "schedule_display": "0 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 119
+        "completed": 123
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-15T22:20:02.822658+08:00",
-      "next_run_at": "2026-12-01T14:00:00+08:00",
-      "last_run_at": "2026-11-30T14:01:18.824162+08:00",
+      "next_run_at": "2026-12-05T14:00:00+08:00",
+      "last_run_at": "2026-12-04T14:01:21.205234+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -286,17 +286,17 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T14:00:00+08:00",
-        "dispatched_at": "2026-11-30T14:00:08.991984+08:00",
-        "lateness_seconds": 9.0,
+        "scheduled_at": "2026-12-04T14:00:00+08:00",
+        "dispatched_at": "2026-12-04T14:00:10.333720+08:00",
+        "lateness_seconds": 10.3,
         "kind": "on_time"
       },
       "last_failure": {
-        "at": "2026-11-25T14:00:24.881615+08:00",
-        "detail": "RuntimeError: HTTP 400: Request path cannot be relayed"
+        "at": "2026-12-02T14:01:56.073555+08:00",
+        "detail": "RuntimeError: HTTP 429: Provider returned error"
       },
       "canonical_completions": [
-        "51fc5aae81f34fe5bd4e794b6f186167"
+        "1c12f4c9b07b4bafb27f8ffb9b1f00c6"
       ]
     },
     {
@@ -305,8 +305,8 @@
       "prompt": "给用户提醒并指导关于投递简历的内容. 在之前的经验教训的基础上再接再厉，使其不断进步，而不是重复。用1-3句话激励用户并提醒他开始投递实习岗位。",
       "skills": [],
       "skill": null,
-      "model": "baidu/ernie-5.5-flash-preview:free",
-      "provider": "openrouter",
+      "model": "stepfun/step-3.7-flash:free",
+      "provider": "nous",
       "base_url": null,
       "script": null,
       "no_agent": false,
@@ -322,22 +322,22 @@
       "schedule_display": "5 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 35
+        "completed": 39
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-29T12:23:03.044638+08:00",
-      "next_run_at": "2026-12-01T14:05:00+08:00",
-      "last_run_at": "2026-11-30T14:07:08.887177+08:00",
+      "next_run_at": "2026-12-05T14:05:00+08:00",
+      "last_run_at": "2026-12-04T14:26:07.425117+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-25T14:05:14.989059+08:00",
-        "detail": "RuntimeError: HTTP 400: Request path cannot be relayed"
+        "at": "2026-12-02T14:08:00.298120+08:00",
+        "detail": "RuntimeError: HTTP 429: Provider returned error"
       },
       "failure_streak": 0,
       "deliver": "qqbot",
@@ -345,16 +345,16 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T14:05:00+08:00",
-        "dispatched_at": "2026-11-30T14:05:08.971509+08:00",
-        "lateness_seconds": 9.0,
+        "scheduled_at": "2026-12-04T14:05:00+08:00",
+        "dispatched_at": "2026-12-04T14:05:10.341916+08:00",
+        "lateness_seconds": 10.3,
         "kind": "on_time"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "0f3300f9c8dd433eafa37375d86ac9fa"
+        "474a80df899b41f8b9de1be4c91fa561"
       ]
     }
   ],
-  "updated_at": "2026-11-30T14:07:10.101566+08:00"
+  "updated_at": "2026-12-04T14:26:08.701961+08:00"
 }
