@@ -76,15 +76,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 133
+        "completed": 149
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-31T09:14:01.360019+08:00",
-      "next_run_at": "2026-12-09T09:00:00+08:00",
-      "last_run_at": "2026-12-08T09:00:57.015954+08:00",
+      "next_run_at": "2026-12-25T09:00:00+08:00",
+      "last_run_at": "2026-12-24T09:01:32.018915+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -101,18 +101,19 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-08T09:00:00+08:00",
-        "dispatched_at": "2026-12-08T09:00:10.333683+08:00",
-        "lateness_seconds": 10.3,
+        "scheduled_at": "2026-12-24T09:00:00+08:00",
+        "dispatched_at": "2026-12-24T09:00:28.055959+08:00",
+        "lateness_seconds": 28.1,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "49473d0335ab4863a8641d429bb86efc"
+        "2a93e3e520e441718c74bc23f0dd0732"
       ],
       "last_failure": {
-        "at": "2026-12-06T09:00:21.011668+08:00",
-        "detail": "RuntimeError: HTTP 404: This model is no longer free. To continue using Step 3.7 Flash, switch to 'stepfun/step-3.7-flash'."
-      }
+        "at": "2026-12-13T09:00:24.512185+08:00",
+        "detail": "[blocked_config] provider credential missing: No access token found for Nous Portal login. [profile 'default', HERMES_HOME /home/ecs-assist-user/.hermes]. Set the provider API key in .env (or `hermes setup`) for that home, or pin a working provider via `hermes cron edit 6c80edbd1e30 --provider <p>`."
+      },
+      "last_run_silent": false
     },
     {
       "id": "d532d93243a4",
@@ -195,15 +196,15 @@
       "schedule_display": "30 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 139
+        "completed": 155
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-10T20:58:24.553786+08:00",
-      "next_run_at": "2026-12-09T12:30:00+08:00",
-      "last_run_at": "2026-12-08T12:33:56.161303+08:00",
+      "next_run_at": "2026-12-25T12:30:00+08:00",
+      "last_run_at": "2026-12-24T12:34:39.964944+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -220,19 +221,20 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-08T12:30:00+08:00",
-        "dispatched_at": "2026-12-08T12:30:10.333880+08:00",
-        "lateness_seconds": 10.3,
+        "scheduled_at": "2026-12-24T12:30:00+08:00",
+        "dispatched_at": "2026-12-24T12:30:28.053464+08:00",
+        "lateness_seconds": 28.1,
         "kind": "on_time"
       },
       "interpreter": "/home/ecs-assist-user/.hermes/scripts/python3",
       "canonical_completions": [
-        "d0ad2c0e66aa4560a56f618a677d34a3"
+        "06eabcd579e44c4489a7effb8d8c1657"
       ],
       "last_failure": {
-        "at": "2026-12-05T12:36:08.887877+08:00",
-        "detail": "RuntimeError: HTTP 503: The requested model is currently unavailable."
-      }
+        "at": "2026-12-13T12:30:44.725329+08:00",
+        "detail": "[blocked_config] provider credential missing: No access token found for Nous Portal login. [profile 'default', HERMES_HOME /home/ecs-assist-user/.hermes]. Set the provider API key in .env (or `hermes setup`) for that home, or pin a working provider via `hermes cron edit 722796644e0c --provider <p>`."
+      },
+      "last_run_silent": false
     },
     {
       "id": "d060cde8ff11",
@@ -261,15 +263,15 @@
       "schedule_display": "0 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 127
+        "completed": 143
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-15T22:20:02.822658+08:00",
-      "next_run_at": "2026-12-09T14:00:00+08:00",
-      "last_run_at": "2026-12-08T14:02:55.009158+08:00",
+      "next_run_at": "2026-12-25T14:00:00+08:00",
+      "last_run_at": "2026-12-24T14:01:51.735606+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -286,18 +288,19 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-08T14:00:00+08:00",
-        "dispatched_at": "2026-12-08T14:00:10.337655+08:00",
-        "lateness_seconds": 10.3,
+        "scheduled_at": "2026-12-24T14:00:00+08:00",
+        "dispatched_at": "2026-12-24T14:00:28.055111+08:00",
+        "lateness_seconds": 28.1,
         "kind": "on_time"
       },
       "last_failure": {
-        "at": "2026-12-05T14:05:59.883511+08:00",
-        "detail": "RuntimeError: HTTP 503: The requested model is currently unavailable."
+        "at": "2026-12-13T14:00:26.798734+08:00",
+        "detail": "[blocked_config:silent] provider credential missing: No access token found for Nous Portal login. [profile 'default', HERMES_HOME /home/ecs-assist-user/.hermes]. Set the provider API key in .env (or `hermes setup`) for that home, or pin a working provider via `hermes cron edit d060cde8ff11 --provider <p>`."
       },
       "canonical_completions": [
-        "7b973baab34648a6b905e286b467f864"
-      ]
+        "5423abd005b7427d9292d7078efdaff1"
+      ],
+      "last_run_silent": false
     },
     {
       "id": "705f784b1e4a",
@@ -356,5 +359,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-08T14:02:56.006322+08:00"
+  "updated_at": "2026-12-24T14:01:52.842521+08:00"
 }
