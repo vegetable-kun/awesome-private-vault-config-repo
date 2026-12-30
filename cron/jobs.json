@@ -76,15 +76,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 149
+        "completed": 155
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-31T09:14:01.360019+08:00",
-      "next_run_at": "2026-12-25T09:00:00+08:00",
-      "last_run_at": "2026-12-24T09:01:32.018915+08:00",
+      "next_run_at": "2026-12-31T09:00:00+08:00",
+      "last_run_at": "2026-12-30T09:01:38.366456+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -101,13 +101,13 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-24T09:00:00+08:00",
-        "dispatched_at": "2026-12-24T09:00:28.055959+08:00",
+        "scheduled_at": "2026-12-30T09:00:00+08:00",
+        "dispatched_at": "2026-12-30T09:00:28.053632+08:00",
         "lateness_seconds": 28.1,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "2a93e3e520e441718c74bc23f0dd0732"
+        "d2bf6bda06be4f3083e450571ac6004e"
       ],
       "last_failure": {
         "at": "2026-12-13T09:00:24.512185+08:00",
@@ -196,15 +196,15 @@
       "schedule_display": "30 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 155
+        "completed": 161
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-10T20:58:24.553786+08:00",
-      "next_run_at": "2026-12-25T12:30:00+08:00",
-      "last_run_at": "2026-12-24T12:34:39.964944+08:00",
+      "next_run_at": "2026-12-31T12:30:00+08:00",
+      "last_run_at": "2026-12-30T12:41:21.734456+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -221,14 +221,14 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-24T12:30:00+08:00",
-        "dispatched_at": "2026-12-24T12:30:28.053464+08:00",
+        "scheduled_at": "2026-12-30T12:30:00+08:00",
+        "dispatched_at": "2026-12-30T12:30:28.054285+08:00",
         "lateness_seconds": 28.1,
         "kind": "on_time"
       },
       "interpreter": "/home/ecs-assist-user/.hermes/scripts/python3",
       "canonical_completions": [
-        "06eabcd579e44c4489a7effb8d8c1657"
+        "31fe04b5ea13431fa12073bfb703fb4d"
       ],
       "last_failure": {
         "at": "2026-12-13T12:30:44.725329+08:00",
@@ -263,15 +263,15 @@
       "schedule_display": "0 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 143
+        "completed": 149
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-15T22:20:02.822658+08:00",
-      "next_run_at": "2026-12-25T14:00:00+08:00",
-      "last_run_at": "2026-12-24T14:01:51.735606+08:00",
+      "next_run_at": "2026-12-31T14:00:00+08:00",
+      "last_run_at": "2026-12-30T14:04:47.888126+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -288,8 +288,8 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-24T14:00:00+08:00",
-        "dispatched_at": "2026-12-24T14:00:28.055111+08:00",
+        "scheduled_at": "2026-12-30T14:00:00+08:00",
+        "dispatched_at": "2026-12-30T14:00:28.054872+08:00",
         "lateness_seconds": 28.1,
         "kind": "on_time"
       },
@@ -298,7 +298,7 @@
         "detail": "[blocked_config:silent] provider credential missing: No access token found for Nous Portal login. [profile 'default', HERMES_HOME /home/ecs-assist-user/.hermes]. Set the provider API key in .env (or `hermes setup`) for that home, or pin a working provider via `hermes cron edit d060cde8ff11 --provider <p>`."
       },
       "canonical_completions": [
-        "5423abd005b7427d9292d7078efdaff1"
+        "642712ebcf924d018fd4d777009cb330"
       ],
       "last_run_silent": false
     },
@@ -359,5 +359,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-24T14:01:52.842521+08:00"
+  "updated_at": "2026-12-30T14:04:49.223344+08:00"
 }
