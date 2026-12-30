@@ -133,19 +133,17 @@ hermes gateway restart
 
 ## 技能（skills/）
 
-`skills/` 下目前纳入七个技能：
+`skills/` 下目前纳入五个技能：
 
-| 技能 | 作用 |
-|---|---|
-| `search-router` | 定义搜索路由规则：按搜索类型选引擎、必填参数、降级顺序与已知陷阱 |
-| `session-recap` | 扫描会话历史，输出「任务清单 / 关键决策 / 数据变化 / 未完成项」总结图 |
-| `llm-api-benchmark` | LLM API 测速与横向对比（TTFT / 生成耗时 / tokens 每秒 / 成本） |
-| `kfc-crazy-thursday` | 「疯狂星期四 / V我50」随机文案获取 |
-| `server-disk-hygiene` | 小内存主机磁盘清理：分层回收、探针命令 |
-| `subprocess-lifecycle-supervision` | 给宿主启动的守护进程加空闲回收与兜底清理（wrapper + monitor） |
-| `research` | 针对高可信度原始来源调研，产出带引用的 Markdown 笔记 |
+ | 技能 | 作用 |
+ |---|---|
+ | `search-router` | 搜索引擎路由（按查询类型选最佳引擎） |
+ | `session-recap` | 会话完成情况渲染（HTML + PNG） |
+ | `kfc-crazy-thursday` | 「疯狂星期四 / V我50」随机文案获取 |
+ | `subprocess-lifecycle-supervision` | 给宿主启动的守护进程加空闲回收与兜底清理（wrapper + monitor） |
+ | `research` | 针对高可信度原始来源调研，产出带引用的 Markdown 笔记 |
 
-`search-router` 与 `hooks/agents-md-gate/` 配合——插件负责在未加载本技能时
+ `search-router` 与 `hooks/agents-md-gate/` 配合——插件负责在未加载本技能时
 拦截违规的搜索调用。
 
 `session-recap` 有**两个渲染依赖**，均**未纳入本仓库**（见下方「仓库范围」）：
@@ -157,7 +155,7 @@ hermes gateway restart
 
 两者均为第三方上游技能（MIT 许可），需自行安装。
 
-> `skills/` 下约 58 MB 多为第三方上游内容，**默认不同步**；目前仅纳入指定的七个。
+> `skills/` 下约 58 MB 多为第三方上游内容，**默认不同步**；目前仅纳入指定的五个。
 > 如需新增，在 `sync.sh` 中按相同格式加一行即可。
 
 ---
@@ -180,7 +178,7 @@ hermes gateway restart
 ## 仓库范围
 
 **当前已纳入**：`AGENTS.md`、`SOUL.md`、`memories/`、`scripts/`、`hooks/`、
-`skills/`（`search-router`、`session-recap`、`llm-api-benchmark`、`kfc-crazy-thursday`、`server-disk-hygiene`、`subprocess-lifecycle-supervision`、`research`）、`cron/jobs.json`
+`skills/`（`search-router`、`session-recap`、`kfc-crazy-thursday`、`subprocess-lifecycle-supervision`、`research`）、`cron/jobs.json`
 
 **尚未纳入**：
 
